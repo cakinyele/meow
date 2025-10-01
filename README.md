@@ -1,2 +1,3 @@
-# meow
-blah
+# Practice repo for CSC2510
+
+Hello friends
